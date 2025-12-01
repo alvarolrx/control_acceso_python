@@ -1,8 +1,16 @@
+"""
+Script: control_acceso.py
+Descripción: Sistema de simulación de login y menú de gestión de usuario.
+Autor: [Tu Nombre Aquí]
+Fecha: 2024
+"""
+
 import time
 
 usuario_correcto = "admin"
 clave_correcta = "1234"
 acceso_concedido = False  
+
 
 print("      SISTEMA DE CONTROL DE ACCESO     ")
 while not acceso_concedido:
@@ -16,6 +24,7 @@ while not acceso_concedido:
         acceso_concedido = True
     else:
         print("Error: Usuario o contraseña incorrectos. Intente de nuevo.\n")
+
 
 while True:
     print("-" * 30)
